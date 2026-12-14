@@ -8,6 +8,10 @@ A 18×17 Pixel font based on 16×15 GB style pixel font.
 
 在GB2312-80的6763个汉字范围内全部经过人工调整，GBK汉字使用自动补齐和简单修整。部分汉字也做了人工调整，主要集中在日文汉字和部分部首。
 
+## 名字和来历
+
+这个是我在IRC软件中的自用字体，原字体有很多大小，但是只有18像素是完全自制的，所以只将18像素单独提取出来。
+
 ## 授权说明
 该字体以免费字体Fixedsys Excelsior 3.01为基础，经Fontforge修改而得到。
 本字体采用 SIL Open Font License 1.1 授权。
