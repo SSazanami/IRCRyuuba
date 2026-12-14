@@ -15,3 +15,5 @@ A 18×17 Pixel font based on 16×15 GB style pixel font.
 ## 授权说明
 该字体以免费字体Fixedsys Excelsior 3.01为基础，经Fontforge修改而得到。
 本字体采用 SIL Open Font License 1.1 授权。
+
+[specimen.png]
